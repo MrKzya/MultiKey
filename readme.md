@@ -3,6 +3,11 @@
     <img src="./assets/project.JPG" alt="project photo" width="900"/>
 </p>
 
+### Сборка
+
+Откройте [src/src.ino](./src/src.ino) в Arduino IDE и выберите **Arduino Nano (ATmega328P)**.
+Версии библиотек, команды для macOS Intel и NixOS и запуск тестов описаны в [инструкции по сборке](./docs/BUILD.md). Результаты аудита и оптимизации — в [отчёте](./docs/OPTIMIZATION.md).
+
 ### Структура функций
 
 ```text
